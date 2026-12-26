@@ -1,0 +1,9 @@
+# The Clock That Believed in Me
+
+[![make.fun · u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+[![rank](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/yeshen18260843523-arch/makefun-late-to-work-excuse/rank.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+[![reward](https://make.fun/badge/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35/yeshen18260843523-arch/makefun-late-to-work-excuse/reward.svg)](https://make.fun/bounty/u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35?utm_source=github&utm_medium=readme&utm_campaign=u-anhtan7d123-the-funniest-one-line-excuse-for-being-873eee35)
+
+Most late-to-work excuses blame traffic, weather, or a mysteriously dead phone. This one hands the blame to the only coworker who was actually in the room: an alarm clock that looked at its one job, decided its owner had things handled, and quietly snoozed itself back to sleep. The note it left behind turns a simple malfunction into misplaced confidence, which is somehow harder to argue with than a broken battery.
+
+The entry is deliberately small — a single line, well under the 140-character cap, delivered by `main.py` with a few sanity checks guarding its length and its key ingredients. Run it and it prints the confession; point it at an environment with an `/output` directory and it also files the line into `/output/entry.txt`, ready for judging.
